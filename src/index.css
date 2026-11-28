@@ -1,4 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --color-cream: #fbf8f4;
+  --color-cream-deep: #f3ede4;
+  --color-forest: #1f4d3a;
+  --color-forest-soft: #2f6b52;
+  --color-moss: #dfeade;
+  --color-pink: #e7a3b5;
+  --color-pink-soft: #f7dde5;
+  --color-pink-deep: #cc748f;
+  --color-ink: #18251f;
+  --color-ink-muted: #5f6f67;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-display: "Sora", system-ui, sans-serif;
+}
 
 :root {
   color-scheme: light;
@@ -11,9 +27,9 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-  background: #fafaf9;
-  color: #1c1917;
+  font-family: var(--font-sans);
+  background: var(--color-cream);
+  color: var(--color-ink);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;

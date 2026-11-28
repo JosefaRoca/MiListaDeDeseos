@@ -1,74 +1,80 @@
-import { ArrowDown, Gift, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Gift, Sparkles } from 'lucide-react';
 
 function Hero() {
   return (
-    <section id="inicio" className="relative overflow-hidden">
-      <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top_left,_rgba(244,63,94,0.12),_transparent_45%),radial-gradient(circle_at_bottom_right,_rgba(120,113,108,0.12),_transparent_40%)]" />
-      <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 sm:px-6 md:grid-cols-2 md:items-center md:py-24 lg:px-8">
-        <div className="space-y-7">
-          <div className="inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-rose-700 shadow-sm">
-            <Sparkles className="h-3.5 w-3.5" />
+    <section id="inicio" className="relative overflow-hidden bg-cream">
+      <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-pink-soft/70 blur-3xl" />
+      <div className="absolute right-0 top-0 h-96 w-96 rounded-full bg-moss/70 blur-3xl" />
+      <div className="absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-pink/20 blur-3xl" />
+
+      <div className="relative mx-auto grid max-w-6xl gap-14 px-4 py-20 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-8 lg:py-28">
+        <div>
+          <div className="inline-flex items-center gap-2 rounded-full border border-forest/15 bg-white/80 px-4 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-forest shadow-sm backdrop-blur">
+            <Sparkles className="h-3.5 w-3.5 text-pink-deep" />
             Cumpleaños & Navidad
           </div>
 
-          <div className="space-y-5">
-            <h1 className="max-w-xl text-4xl font-extrabold tracking-tight text-stone-900 sm:text-5xl lg:text-6xl">
-              Pequeños deseos,
-              <span className="block text-rose-600">grandes sonrisas.</span>
-            </h1>
-            <p className="max-w-lg text-base leading-7 text-stone-600 sm:text-lg">
-              Una guía sencilla con las ideas que más me harían feliz. Aquí encontrarás opciones, detalles y mis gustos para acertar sin complicaciones.
-            </p>
-          </div>
+          <h1 className="mt-8 max-w-3xl font-display text-5xl font-extrabold leading-[0.95] tracking-tight text-ink sm:text-6xl lg:text-7xl">
+            Regalos que
+            <span className="block text-forest">se sienten</span>
+            <span className="block text-pink-deep">especiales.</span>
+          </h1>
 
-          <div className="flex flex-wrap gap-3">
+          <p className="mt-7 max-w-xl text-base leading-8 text-ink-muted sm:text-lg">
+            Una wishlist con ideas, detalles y gustos para regalar con intención. Simple, bonita y fácil de explorar.
+          </p>
+
+          <div className="mt-10 flex flex-wrap items-center gap-4">
             <a
               href="#deseos"
-              className="inline-flex items-center gap-2 rounded-full bg-stone-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-rose-600"
+              className="inline-flex items-center gap-2 rounded-full bg-forest px-7 py-3.5 text-sm font-semibold text-cream transition duration-300 hover:-translate-y-0.5 hover:bg-forest-soft hover:shadow-lg hover:shadow-forest/20"
             >
               Explorar deseos
-              <ArrowDown className="h-4 w-4" />
+              <ArrowUpRight className="h-4 w-4" />
             </a>
             <a
               href="#tallas"
-              className="inline-flex items-center gap-2 rounded-full border border-stone-300 bg-white px-6 py-3 text-sm font-semibold text-stone-700 transition hover:border-stone-400 hover:text-stone-900"
+              className="inline-flex items-center gap-2 rounded-full border border-forest/20 bg-white/70 px-7 py-3.5 text-sm font-semibold text-forest transition duration-300 hover:border-pink-deep/40 hover:bg-pink-soft/50"
             >
               Ver mis gustos
             </a>
           </div>
 
-          <div className="grid grid-cols-3 gap-4 border-t border-stone-200 pt-6">
-            <div>
-              <p className="text-2xl font-bold text-stone-900">6</p>
-              <p className="text-xs font-medium uppercase tracking-wide text-stone-500">Ideas</p>
+          <div className="mt-12 flex flex-wrap gap-3">
+            <div className="rounded-full border border-forest/10 bg-white/80 px-5 py-3 backdrop-blur">
+              <p className="text-sm font-bold text-forest">Ideas curadas</p>
+              <p className="text-xs text-ink-muted">Con nota y enlace</p>
             </div>
-            <div>
-              <p className="text-2xl font-bold text-stone-900">2</p>
-              <p className="text-xs font-medium uppercase tracking-wide text-stone-500">Ocasiones</p>
+            <div className="rounded-full border border-pink/30 bg-pink-soft/60 px-5 py-3">
+              <p className="text-sm font-bold text-forest">2 ocasiones</p>
+              <p className="text-xs text-ink-muted">Cumpleaños y Navidad</p>
             </div>
-            <div>
-              <p className="text-2xl font-bold text-stone-900">100%</p>
-              <p className="text-xs font-medium uppercase tracking-wide text-stone-500">Con cariño</p>
+            <div className="rounded-full border border-forest/10 bg-moss/60 px-5 py-3">
+              <p className="text-sm font-bold text-forest">Guía rápida</p>
+              <p className="text-xs text-ink-muted">Tallas y gustos</p>
             </div>
           </div>
         </div>
 
         <div className="relative">
-          <div className="overflow-hidden rounded-[2rem] border border-stone-200 bg-stone-100 shadow-2xl shadow-stone-200/70">
+          <div className="absolute -inset-4 rounded-[2.5rem] border border-forest/10 bg-white/40" />
+          <div className="relative overflow-hidden rounded-[2rem] border border-white/80 bg-cream-deep shadow-2xl shadow-forest/10">
             <img
-              src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=1200&q=80"
-              alt="Regalos envueltos con estilo elegante"
-              className="h-[420px] w-full object-cover sm:h-[500px]"
+              src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1200&q=80"
+              alt="Regalos envueltos en tonos rosados y verdes"
+              className="h-[440px] w-full object-cover sm:h-[560px]"
             />
+            <div className="absolute inset-0 bg-gradient-to-t from-forest/20 via-transparent to-transparent" />
           </div>
-          <div className="absolute -bottom-5 left-4 right-4 rounded-2xl border border-stone-200/80 bg-white/95 p-4 shadow-lg backdrop-blur sm:left-6 sm:right-auto sm:w-72">
-            <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-rose-100 text-rose-600">
+
+          <div className="absolute -bottom-6 left-6 right-6 rounded-3xl border border-white/70 bg-white/90 p-5 shadow-xl shadow-forest/10 backdrop-blur sm:left-auto sm:right-8 sm:w-72">
+            <div className="flex items-start gap-4">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-pink-soft text-pink-deep">
                 <Gift className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-sm font-semibold text-stone-900">Fácil de elegir</p>
-                <p className="text-xs text-stone-500">Detalles, precios y enlaces en cada deseo.</p>
+                <p className="text-sm font-semibold text-ink">Elige con confianza</p>
+                <p className="mt-1 text-sm leading-6 text-ink-muted">Cada deseo tiene precio, detalle y un link directo.</p>
               </div>
             </div>
           </div>

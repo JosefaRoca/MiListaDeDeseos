@@ -3,58 +3,58 @@ import { misTallasYGustos } from '../data/deseos';
 
 function TallasYGustos() {
   return (
-    <section id="tallas" className="py-20 sm:py-24">
+    <section id="tallas" className="bg-cream py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-rose-600">Mis gustos</p>
-          <h2 className="mt-3 text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">Detalles para acertar</h2>
-          <p className="mt-4 text-base leading-7 text-stone-600">
+          <p className="text-sm font-semibold uppercase tracking-[0.22em] text-pink-deep">Mis gustos</p>
+          <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-ink sm:text-5xl">Detalles para acertar</h2>
+          <p className="mt-4 text-base leading-7 text-ink-muted">
             Una referencia rápida de tallas, colores y preferencias para que cualquier regalo se sienta pensado para mí.
           </p>
         </div>
 
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
-          <div className="rounded-3xl border border-stone-200 bg-white p-6 shadow-sm sm:p-8">
+          <div className="rounded-[2rem] border border-forest/10 bg-white/80 p-6 shadow-sm sm:p-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-stone-900 text-white">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-forest text-cream">
                 <Ruler className="h-5 w-5" />
               </div>
-              <h3 className="text-xl font-semibold text-stone-900">Tallas</h3>
+              <h3 className="font-display text-xl font-semibold text-ink">Tallas</h3>
             </div>
             <dl className="mt-6 space-y-4">
               {misTallasYGustos.tallas.map((item) => (
-                <div key={item.tipo} className="flex items-center justify-between gap-4 border-b border-stone-100 pb-4 last:border-0 last:pb-0">
-                  <dt className="text-sm text-stone-500">{item.tipo}</dt>
-                  <dd className="text-sm font-semibold text-stone-900">{item.valor}</dd>
+                <div key={item.tipo} className="flex items-center justify-between gap-4 border-b border-forest/10 pb-4 last:border-0 last:pb-0">
+                  <dt className="text-sm text-ink-muted">{item.tipo}</dt>
+                  <dd className="text-sm font-semibold text-forest">{item.valor}</dd>
                 </div>
               ))}
             </dl>
           </div>
 
-          <div className="rounded-3xl border border-stone-200 bg-white p-6 shadow-sm sm:p-8">
+          <div className="rounded-[2rem] border border-forest/10 bg-white/80 p-6 shadow-sm sm:p-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-rose-100 text-rose-600">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-pink-soft text-pink-deep">
                 <Palette className="h-5 w-5" />
               </div>
-              <h3 className="text-xl font-semibold text-stone-900">Colores favoritos</h3>
+              <h3 className="font-display text-xl font-semibold text-ink">Colores favoritos</h3>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               {misTallasYGustos.coloresFavoritos.map((color) => (
-                <span key={color} className="rounded-full border border-stone-200 bg-stone-50 px-4 py-2 text-sm font-medium text-stone-700">
+                <span key={color} className="rounded-full border border-forest/10 bg-moss/40 px-4 py-2 text-sm font-medium text-forest">
                   {color}
                 </span>
               ))}
             </div>
 
             <div className="mt-8">
-              <div className="flex items-center gap-2 text-sm font-semibold text-stone-900">
-                <Sparkles className="h-4 w-4 text-rose-600" />
+              <div className="flex items-center gap-2 text-sm font-semibold text-ink">
+                <Sparkles className="h-4 w-4 text-pink-deep" />
                 También me gusta
               </div>
               <ul className="mt-4 space-y-3">
                 {misTallasYGustos.gustosExtra.map((gusto) => (
-                  <li key={gusto} className="flex gap-3 text-sm text-stone-600">
-                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-rose-500" />
+                  <li key={gusto} className="flex gap-3 text-sm text-ink-muted">
+                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-pink-deep" />
                     {gusto}
                   </li>
                 ))}
@@ -63,16 +63,16 @@ function TallasYGustos() {
           </div>
         </div>
 
-        <div className="mt-6 rounded-3xl border border-amber-200 bg-amber-50/70 p-6 sm:p-8">
+        <div className="mt-6 rounded-[2rem] border border-pink/25 bg-pink-soft/35 p-6 sm:p-8">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-pink-deep">
               <Ban className="h-5 w-5" />
             </div>
-            <h3 className="text-lg font-semibold text-stone-900">Mejor evitar</h3>
+            <h3 className="font-display text-lg font-semibold text-ink">Mejor evitar</h3>
           </div>
           <div className="mt-4 flex flex-wrap gap-3">
             {misTallasYGustos.evitar.map((item) => (
-              <span key={item} className="rounded-full border border-amber-200 bg-white px-4 py-2 text-sm text-stone-700">
+              <span key={item} className="rounded-full border border-pink/20 bg-white/80 px-4 py-2 text-sm text-ink-muted">
                 {item}
               </span>
             ))}
