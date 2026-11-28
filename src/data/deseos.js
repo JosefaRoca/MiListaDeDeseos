@@ -112,7 +112,7 @@ export const deseos = [
     nombre: "Libro kafka",
     precio: "$10.000",
     ocasion: "Ambos",
-    categoria: "Taza",
+    categoria: "Libro",
     prioridad: "Idea extra",
     nota: "Me gustaria leer mas seguido, empezando por leer los libros de kafka.",
     imagen: "/images/kafka.png",
