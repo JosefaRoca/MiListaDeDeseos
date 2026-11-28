@@ -131,24 +131,33 @@ export const deseos = [
     enlace: "https://chalada.cl/collections/ballerinas/products/zapato-chalada-mujer-nazzer-4-negro-casual",
     reservado: false,
   },
+  {
+    id: 12,
+    nombre: "Set para hacer telar bordado",
+    precio: "$8.000",
+    ocasion: "Ambos",
+    categoria: "Manualidad",
+    prioridad: "ME ENCANTARIA !!!",
+    nota: "Me gusta mucho realizar manualidades, seria un buen regalo.",
+    imagen: "/public/images/bordado.png",
+    enlace: "https://www.casaideas.cl/producto/3230674000014-set-para-hacer-telar-bordado-23x29.html",
+    reservado: false,
+  },
 ];
 
 export const misTallasYGustos = {
   tallas: [
-    { tipo: "Poleras / Polerones", valor: "M (o L si es oversize)" },
-    { tipo: "Pantalones", valor: "40 / M" },
-    { tipo: "Calzado", valor: "39 CL (25 cm)" },
-    { tipo: "Anillos", valor: "Talla 7" },
+    { tipo: "Poleras / Polerones", valor: "S o M" },
+    { tipo: "Calzado", valor: "38 - 39" },
   ],
-  coloresFavoritos: ["Negro", "Beige", "Verde salvia", "Azul marino", "Crema"],
+  coloresFavoritos: ["Negro", "Cafe", "Verde "],
   gustosExtra: [
-    "Café de especialidad y té chai",
-    "Accesorios minimalistas plateados",
-    "Papelería bonita y libretas punteadas",
-    "Velas aromáticas de vainilla o madera",
+    "Armar legos del miniso",
+    "Papelería bonita y libretas",
+    "Velas aromáticas de vainilla",
   ],
   evitar: [
-    "Perfumes muy dulces",
+    "Maquillaje",
     "Ropa con estampados muy grandes",
   ],
 };
