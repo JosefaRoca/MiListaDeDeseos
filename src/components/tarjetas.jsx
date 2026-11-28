@@ -8,6 +8,11 @@ const prioridadStyles = {
 };
 
 function WishList() {
+  const deseosUnicos = deseos.filter((deseo, index, lista) => {
+    const nombre = deseo.nombre?.trim().toLowerCase();
+    return lista.findIndex((item) => item.id === deseo.id || item.nombre?.trim().toLowerCase() === nombre) === index;
+  });
+
   return (
     <section id="deseos" className="bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -16,16 +21,16 @@ function WishList() {
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-rose-600">Lista de deseos</p>
             <h2 className="mt-3 text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">Ideas que me encantaría recibir</h2>
             <p className="mt-4 text-base leading-7 text-stone-600">
-              Cada detalle está pensado para ayudarte a elegir con confianza.
+              Cada detalle está pensado para ayudarte a elegir con confianza, desde el estilo hasta la ocasión.
             </p>
           </div>
           <div className="rounded-2xl border border-stone-200 bg-stone-50 px-4 py-3 text-sm text-stone-600">
-            <span className="font-semibold text-stone-900">{deseos.length}</span> ideas disponibles
+            <span className="font-semibold text-stone-900">{deseosUnicos.length}</span> ideas disponibles
           </div>
         </div>
 
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {deseos.map((deseo) => (
+          {deseosUnicos.map((deseo) => (
             <article
               key={deseo.id}
               className="group flex h-full flex-col overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-stone-200/60"
