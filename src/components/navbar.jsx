@@ -1,80 +1,78 @@
 import { useState } from 'react';
 import { Gift, Menu, X } from 'lucide-react';
 
+const enlaces = [
+  { nombre: 'Inicio', href: '#inicio' },
+  { nombre: 'Deseos', href: '#deseos' },
+  { nombre: 'Mis gustos', href: '#tallas' },
+];
+
 function Navbar() {
   const [menuAbierto, setMenuAbierto] = useState(false);
 
-  const enlaces = [
-    { nombre: 'Inicio', href: '#inicio' },
-    { nombre: 'Lista de deseos', href: '#deseos' },
-    { nombre: 'Mis tallas y gustos', href: '#tallas' },
-  ];
-
   return (
-    <header className="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-stone-200">
-      <nav className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-        
-        {/* Logo */}
-        <a href="#inicio" className="flex items-center gap-2 text-stone-800 font-bold text-lg">
-          <span className="p-2 bg-rose-100 text-rose-600 rounded-xl">
-            <Gift className="w-5 h-5" />
+    <header className="sticky top-0 z-50 border-b border-stone-200/80 bg-stone-50/90 backdrop-blur-xl">
+      <nav className="mx-auto flex h-20 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <a href="#inicio" className="flex items-center gap-3 text-stone-900">
+          <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-rose-600 text-white shadow-sm shadow-rose-200">
+            <Gift className="h-5 w-5" />
           </span>
-          <span>Mi Lista de Deseos</span>
+          <div className="leading-tight">
+            <p className="text-sm font-semibold tracking-wide text-rose-600">Wishlist</p>
+            <p className="text-base font-bold">Mi Lista de Deseos</p>
+          </div>
         </a>
 
-        {/* Enlaces en computador */}
-        <div className="hidden md:flex items-center gap-8">
-          <ul className="flex items-center gap-6 text-sm font-medium text-stone-600">
+        <div className="hidden items-center gap-8 md:flex">
+          <ul className="flex items-center gap-7 text-sm font-medium text-stone-600">
             {enlaces.map((enlace) => (
               <li key={enlace.nombre}>
-                <a
-                  href={enlace.href}
-                  className="hover:text-rose-600 transition-colors"
-                >
+                <a href={enlace.href} className="transition-colors hover:text-stone-900">
                   {enlace.nombre}
                 </a>
               </li>
             ))}
           </ul>
-
           <a
             href="#deseos"
-            className="bg-rose-600 hover:bg-rose-700 text-white text-sm font-medium px-4 py-2 rounded-full transition-colors shadow-sm"
+            className="inline-flex items-center rounded-full bg-stone-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-rose-600"
           >
-            Ver deseos
+            Ver lista
           </a>
         </div>
 
-        {/* Botón hamburguesa para celular */}
         <button
+          type="button"
           onClick={() => setMenuAbierto(!menuAbierto)}
-          className="md:hidden p-2 rounded-lg text-stone-600 hover:bg-stone-100"
-          aria-label="Abrir menú"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-stone-200 text-stone-700 transition hover:bg-white md:hidden"
+          aria-label={menuAbierto ? 'Cerrar menú' : 'Abrir menú'}
+          aria-expanded={menuAbierto}
         >
-          {menuAbierto ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          {menuAbierto ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </nav>
 
-      {/* Menú desplegable en celular */}
       {menuAbierto && (
-        <div className="md:hidden bg-white border-b border-stone-200 px-4 pt-2 pb-4 space-y-2">
-          {enlaces.map((enlace) => (
+        <div className="border-t border-stone-200 bg-white px-4 py-4 md:hidden">
+          <div className="mx-auto flex max-w-6xl flex-col gap-1">
+            {enlaces.map((enlace) => (
+              <a
+                key={enlace.nombre}
+                href={enlace.href}
+                onClick={() => setMenuAbierto(false)}
+                className="rounded-xl px-3 py-3 text-sm font-medium text-stone-700 transition hover:bg-stone-100 hover:text-stone-900"
+              >
+                {enlace.nombre}
+              </a>
+            ))}
             <a
-              key={enlace.nombre}
-              href={enlace.href}
+              href="#deseos"
               onClick={() => setMenuAbierto(false)}
-              className="block py-2 px-3 rounded-lg text-stone-700 font-medium hover:bg-rose-50 hover:text-rose-600"
+              className="mt-2 rounded-xl bg-stone-900 px-3 py-3 text-center text-sm font-semibold text-white transition hover:bg-rose-600"
             >
-              {enlace.nombre}
+              Ver lista
             </a>
-          ))}
-          <a
-            href="#deseos"
-            onClick={() => setMenuAbierto(false)}
-            className="block text-center bg-rose-600 text-white font-medium py-2.5 rounded-xl mt-2"
-          >
-            Ver deseos
-          </a>
+          </div>
         </div>
       )}
     </header>
