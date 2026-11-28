@@ -3,6 +3,7 @@ import { Gift, Menu, X } from 'lucide-react';
 
 const enlaces = [
   { nombre: 'Inicio', href: '#inicio' },
+  { nombre: 'Tiendas', href: '#tiendas' },
   { nombre: 'Deseos', href: '#deseos' },
   { nombre: 'Mis gustos', href: '#tallas' },
 ];

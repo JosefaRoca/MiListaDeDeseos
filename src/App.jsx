@@ -1,5 +1,6 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import TiendasFavoritas from './components/TiendasFavoritas';
 import WishList from './components/tarjetas';
 import TallasYGustos from './components/TallasYGustos';
 
@@ -9,6 +10,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <TiendasFavoritas />
         <WishList />
         <TallasYGustos />
       </main>
